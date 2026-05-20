@@ -292,22 +292,6 @@
         "runtime": {
           "bin/placeholder/Contra-Filé.Domain.dll": {}
         }
-      },
-      "Contra-Filé.Infrastructure/1.0.0": {
-        "type": "project",
-        "framework": ".NETCoreApp,Version=v9.0",
-        "dependencies": {
-          "BCrypt.Net-Next": "4.1.0",
-          "Contra-Filé.Domain": "1.0.0",
-          "Microsoft.EntityFrameworkCore": "9.0.14",
-          "Pomelo.EntityFrameworkCore.MySql": "9.0.0"
-        },
-        "compile": {
-          "bin/placeholder/Contra-Filé.Infrastructure.dll": {}
-        },
-        "runtime": {
-          "bin/placeholder/Contra-Filé.Infrastructure.dll": {}
-        }
       }
     }
   },
@@ -767,18 +751,12 @@
       "type": "project",
       "path": "../Contra-Filé.Domain/Contra-Filé.Domain.csproj",
       "msbuildProject": "../Contra-Filé.Domain/Contra-Filé.Domain.csproj"
-    },
-    "Contra-Filé.Infrastructure/1.0.0": {
-      "type": "project",
-      "path": "../Contra-Filé.Infrastructure/Contra-Filé.Infrastructure.csproj",
-      "msbuildProject": "../Contra-Filé.Infrastructure/Contra-Filé.Infrastructure.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net9.0": [
       "BCrypt.Net-Next >= 4.1.0",
       "Contra-Filé.Domain >= 1.0.0",
-      "Contra-Filé.Infrastructure >= 1.0.0",
       "Microsoft.EntityFrameworkCore >= 9.0.14",
       "Pomelo.EntityFrameworkCore.MySql >= 9.0.0"
     ]
@@ -818,9 +796,6 @@
           "projectReferences": {
             "C:\\Users\\gkost\\Documents\\2TDSPG\\Contra-Filé CP3\\Contra-Filé.Domain\\Contra-Filé.Domain.csproj": {
               "projectPath": "C:\\Users\\gkost\\Documents\\2TDSPG\\Contra-Filé CP3\\Contra-Filé.Domain\\Contra-Filé.Domain.csproj"
-            },
-            "C:\\Users\\gkost\\Documents\\2TDSPG\\Contra-Filé CP3\\Contra-Filé.Infrastructure\\Contra-Filé.Infrastructure.csproj": {
-              "projectPath": "C:\\Users\\gkost\\Documents\\2TDSPG\\Contra-Filé CP3\\Contra-Filé.Infrastructure\\Contra-Filé.Infrastructure.csproj"
             }
           }
         }

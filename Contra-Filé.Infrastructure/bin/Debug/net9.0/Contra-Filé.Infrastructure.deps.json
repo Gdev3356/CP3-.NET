@@ -9,6 +9,7 @@
       "Contra-Filé.Infrastructure/1.0.0": {
         "dependencies": {
           "BCrypt.Net-Next": "4.1.0",
+          "Contra-Filé.Application": "1.0.0",
           "Contra-Filé.Domain": "1.0.0",
           "Microsoft.EntityFrameworkCore": "9.0.14",
           "Pomelo.EntityFrameworkCore.MySql": "9.0.0"
@@ -184,6 +185,20 @@
           }
         }
       },
+      "Contra-Filé.Application/1.0.0": {
+        "dependencies": {
+          "BCrypt.Net-Next": "4.1.0",
+          "Contra-Filé.Domain": "1.0.0",
+          "Microsoft.EntityFrameworkCore": "9.0.14",
+          "Pomelo.EntityFrameworkCore.MySql": "9.0.0"
+        },
+        "runtime": {
+          "Contra-Filé.Application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
       "Contra-Filé.Domain/1.0.0": {
         "dependencies": {
           "BCrypt.Net-Next": "4.1.0",
@@ -309,6 +324,11 @@
       "sha512": "sha512-cl7S4s6CbJno0LjNxrBHNc2xxmCliR5i40ATPZk/eTywVaAbHCbdc9vbGc3QThvwGjHqrDHT8vY9m1VF/47o0g==",
       "path": "pomelo.entityframeworkcore.mysql/9.0.0",
       "hashPath": "pomelo.entityframeworkcore.mysql.9.0.0.nupkg.sha512"
+    },
+    "Contra-Filé.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
     },
     "Contra-Filé.Domain/1.0.0": {
       "type": "project",

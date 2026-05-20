@@ -1,8 +1,14 @@
 ﻿using Contra_Filé.Domain.Entities;
+using System.ComponentModel.DataAnnotations;
 
 namespace Contra_Filé.Application.DTO;
 
-public record PedidoRequest(Guid MesaId, Guid UserId, List<Guid> PratoIds)
+/// <summary>Dados para abertura de um pedido.</summary>
+public record PedidoRequest(
+    [property: Required] Guid MesaId,
+    [property: Required] Guid UserId,
+    List<Guid>? PratoIds)
 {
+    /// <summary>Constrói a entidade <see cref="Pedido"/>.</summary>
     public Pedido ToDomain() => new Pedido(0m, MesaId, UserId);
 }

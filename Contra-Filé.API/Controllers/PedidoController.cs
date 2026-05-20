@@ -1,35 +1,58 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Contra_Filé.Application.DTO;
 using Contra_Filé.Application.Services;
-using Contra_Filé.Application.DTO;
+using Microsoft.AspNetCore.Mvc;
 
-namespace Contra_Filé.API.Controllers;
+namespace Contra_Filé.Controllers;
 
+/// <summary>
+/// Gerenciamento de pedidos do restaurante.
+/// </summary>
 [Route("api/[controller]")]
 [ApiController]
-public class PedidoController : ControllerBase
+[Produces("application/json")]
+public class PedidoController(IPedidoService pedidoService) : ControllerBase
 {
-    private readonly IPedidoService _pedidoService;
-
-    public PedidoController(IPedidoService pedidoService) => _pedidoService = pedidoService;
-
+    /// <summary>Lista todos os pedidos.</summary>
+    /// <response code="200">Lista retornada com sucesso.</response>
     [HttpGet]
-    public IActionResult GetAll() => Ok(_pedidoService.GetAll());
+    [ProducesResponseType(typeof(IReadOnlyList<PedidoResponse>), StatusCodes.Status200OK)]
+    public IActionResult GetAll() => Ok(pedidoService.GetAll());
 
+    /// <summary>Obtém um pedido pelo id.</summary>
+    /// <param name="id">Identificador único do pedido.</param>
+    /// <response code="200">Pedido encontrado.</response>
+    /// <response code="404">Pedido não encontrado.</response>
     [HttpGet("{id:guid}")]
+    [ProducesResponseType(typeof(PedidoResponse), StatusCodes.Status200OK)]
+    [ProducesResponseType(StatusCodes.Status404NotFound)]
     public IActionResult GetById(Guid id)
     {
-        var pedido = _pedidoService.GetById(id);
+        var pedido = pedidoService.GetById(id);
         return pedido is null ? NotFound() : Ok(pedido);
     }
 
+    /// <summary>Abre um novo pedido para uma mesa.</summary>
+    /// <param name="request">Dados do pedido (mesa, usuário, pratos).</param>
+    /// <response code="201">Pedido criado.</response>
+    /// <response code="400">Dados inválidos ou regra de negócio violada.</response>
     [HttpPost]
+    [ProducesResponseType(typeof(PedidoResponse), StatusCodes.Status201Created)]
+    [ProducesResponseType(StatusCodes.Status400BadRequest)]
     public IActionResult Create([FromBody] PedidoRequest request)
     {
-        var pedido = _pedidoService.Create(request);
-        return Ok(pedido);
+        if (!ModelState.IsValid) return BadRequest(ModelState);
+
+        var pedido = pedidoService.Create(request);
+        return CreatedAtAction(nameof(GetById), new { id = pedido.Id }, pedido);
     }
 
+    /// <summary>Remove um pedido pelo id.</summary>
+    /// <param name="id">Identificador único do pedido.</param>
+    /// <response code="204">Removido com sucesso.</response>
+    /// <response code="404">Pedido não encontrado.</response>
     [HttpDelete("{id:guid}")]
+    [ProducesResponseType(StatusCodes.Status204NoContent)]
+    [ProducesResponseType(StatusCodes.Status404NotFound)]
     public IActionResult Delete(Guid id) =>
-        _pedidoService.Delete(id) ? NoContent() : NotFound();
+        pedidoService.Delete(id) ? NoContent() : NotFound();
 }

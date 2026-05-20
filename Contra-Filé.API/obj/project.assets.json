@@ -1037,7 +1037,6 @@
         "dependencies": {
           "BCrypt.Net-Next": "4.1.0",
           "Contra-Filé.Domain": "1.0.0",
-          "Contra-Filé.Infrastructure": "1.0.0",
           "Microsoft.EntityFrameworkCore": "9.0.14",
           "Pomelo.EntityFrameworkCore.MySql": "9.0.0"
         },
@@ -1068,6 +1067,7 @@
         "framework": ".NETCoreApp,Version=v9.0",
         "dependencies": {
           "BCrypt.Net-Next": "4.1.0",
+          "Contra-Filé.Application": "1.0.0",
           "Contra-Filé.Domain": "1.0.0",
           "Microsoft.EntityFrameworkCore": "9.0.14",
           "Pomelo.EntityFrameworkCore.MySql": "9.0.0"

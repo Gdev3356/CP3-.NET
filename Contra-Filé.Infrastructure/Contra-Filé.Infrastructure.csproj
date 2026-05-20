@@ -15,6 +15,7 @@
 
     <ItemGroup>
       <ProjectReference Include="..\Contra-Filé.Domain\Contra-Filé.Domain.csproj" />
+        <ProjectReference Include="..\Contra-Filé.Application\Contra-Filé.Application.csproj" />
     </ItemGroup>
 
 </Project>

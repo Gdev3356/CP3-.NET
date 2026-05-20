@@ -1,7 +1,5 @@
-using Microsoft.EntityFrameworkCore;
-using Contra_Filé.Application.Services;
-using Contra_Filé.Infrastructure.Persistence;
-
+using Contra_Filé.API.Exceptions;
+using Contra_Filé.Extensions;
 
 namespace Contra_Filé.API;
 
@@ -11,33 +9,32 @@ public class Program
     {
         var builder = WebApplication.CreateBuilder(args);
 
-        // Add services to the container.
-
-        builder.Services.AddDbContext<ContraFiléContext>(options =>
-        {
-            // Conexão com o MySQL
-            var connectionString = builder.Configuration.GetConnectionString("ContraFiléMySQL");
-            options.UseMySql(connectionString,ServerVersion.AutoDetect(connectionString));
-        });
-        
-        builder.Services.AddScoped<IPedidoService, PedidoService>();
+        builder.Services.AddContraFiléDbContext(builder.Configuration);
+        builder.Services.AddContraFiléServices();
+        builder.Services.AddContraFiléSwagger();
 
         builder.Services.AddControllers();
-        // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
+
+        builder.Services.AddExceptionHandler<GlobalExceptionHandler>();
+        builder.Services.AddProblemDetails();
 
         var app = builder.Build();
 
-        // Configure the HTTP request pipeline.
+        // ExceptionHandler ANTES do roteamento
+        app.UseExceptionHandler();
+
         if (app.Environment.IsDevelopment())
         {
-            app.MapOpenApi();
+            app.UseSwagger();
+            app.UseSwaggerUI(options =>
+            {
+                options.SwaggerEndpoint("/swagger/v1/swagger.json", "Contra-Filé API v1");
+                options.RoutePrefix = ""; // Swagger na raiz: http://localhost:5xxx/
+            });
         }
 
         app.UseHttpsRedirection();
-
         app.UseAuthorization();
-
-
         app.MapControllers();
 
         app.Run();

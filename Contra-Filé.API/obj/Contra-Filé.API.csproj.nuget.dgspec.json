@@ -157,9 +157,6 @@
             "projectReferences": {
               "C:\\Users\\gkost\\Documents\\2TDSPG\\Contra-Filé CP3\\Contra-Filé.Domain\\Contra-Filé.Domain.csproj": {
                 "projectPath": "C:\\Users\\gkost\\Documents\\2TDSPG\\Contra-Filé CP3\\Contra-Filé.Domain\\Contra-Filé.Domain.csproj"
-              },
-              "C:\\Users\\gkost\\Documents\\2TDSPG\\Contra-Filé CP3\\Contra-Filé.Infrastructure\\Contra-Filé.Infrastructure.csproj": {
-                "projectPath": "C:\\Users\\gkost\\Documents\\2TDSPG\\Contra-Filé CP3\\Contra-Filé.Infrastructure\\Contra-Filé.Infrastructure.csproj"
               }
             }
           }
@@ -350,6 +347,9 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
+              "C:\\Users\\gkost\\Documents\\2TDSPG\\Contra-Filé CP3\\Contra-Filé.Application\\Contra-Filé.Application.csproj": {
+                "projectPath": "C:\\Users\\gkost\\Documents\\2TDSPG\\Contra-Filé CP3\\Contra-Filé.Application\\Contra-Filé.Application.csproj"
+              },
               "C:\\Users\\gkost\\Documents\\2TDSPG\\Contra-Filé CP3\\Contra-Filé.Domain\\Contra-Filé.Domain.csproj": {
                 "projectPath": "C:\\Users\\gkost\\Documents\\2TDSPG\\Contra-Filé CP3\\Contra-Filé.Domain\\Contra-Filé.Domain.csproj"
               }

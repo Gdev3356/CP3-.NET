@@ -278,6 +278,22 @@
           }
         }
       },
+      "Contra-Filé.Application/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "dependencies": {
+          "BCrypt.Net-Next": "4.1.0",
+          "Contra-Filé.Domain": "1.0.0",
+          "Microsoft.EntityFrameworkCore": "9.0.14",
+          "Pomelo.EntityFrameworkCore.MySql": "9.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Contra-Filé.Application.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Contra-Filé.Application.dll": {}
+        }
+      },
       "Contra-Filé.Domain/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v9.0",
@@ -747,6 +763,11 @@
         "pomelo.entityframeworkcore.mysql.nuspec"
       ]
     },
+    "Contra-Filé.Application/1.0.0": {
+      "type": "project",
+      "path": "../Contra-Filé.Application/Contra-Filé.Application.csproj",
+      "msbuildProject": "../Contra-Filé.Application/Contra-Filé.Application.csproj"
+    },
     "Contra-Filé.Domain/1.0.0": {
       "type": "project",
       "path": "../Contra-Filé.Domain/Contra-Filé.Domain.csproj",
@@ -756,6 +777,7 @@
   "projectFileDependencyGroups": {
     "net9.0": [
       "BCrypt.Net-Next >= 4.1.0",
+      "Contra-Filé.Application >= 1.0.0",
       "Contra-Filé.Domain >= 1.0.0",
       "Microsoft.EntityFrameworkCore >= 9.0.14",
       "Pomelo.EntityFrameworkCore.MySql >= 9.0.0"
@@ -794,6 +816,9 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "projectReferences": {
+            "C:\\Users\\gkost\\Documents\\2TDSPG\\Contra-Filé CP3\\Contra-Filé.Application\\Contra-Filé.Application.csproj": {
+              "projectPath": "C:\\Users\\gkost\\Documents\\2TDSPG\\Contra-Filé CP3\\Contra-Filé.Application\\Contra-Filé.Application.csproj"
+            },
             "C:\\Users\\gkost\\Documents\\2TDSPG\\Contra-Filé CP3\\Contra-Filé.Domain\\Contra-Filé.Domain.csproj": {
               "projectPath": "C:\\Users\\gkost\\Documents\\2TDSPG\\Contra-Filé CP3\\Contra-Filé.Domain\\Contra-Filé.Domain.csproj"
             }
