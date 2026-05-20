@@ -282,3 +282,5 @@ C:\Users\gkost\Documents\2TDSPG\Contra-Filé CP3\Contra-Filé.API\obj\Debug\net9
 C:\Users\gkost\Documents\2TDSPG\Contra-Filé CP3\Contra-Filé.API\obj\Debug\net9.0\Contra-Filé.API.pdb
 C:\Users\gkost\Documents\2TDSPG\Contra-Filé CP3\Contra-Filé.API\obj\Debug\net9.0\Contra-Filé.API.genruntimeconfig.cache
 C:\Users\gkost\Documents\2TDSPG\Contra-Filé CP3\Contra-Filé.API\obj\Debug\net9.0\ref\Contra-Filé.API.dll
+C:\Users\gkost\Documents\2TDSPG\Contra-Filé CP3\Contra-Filé.API\bin\Debug\net9.0\Contra-Filé.API.xml
+C:\Users\gkost\Documents\2TDSPG\Contra-Filé CP3\Contra-Filé.API\obj\Debug\net9.0\Contra-Filé.API.xml

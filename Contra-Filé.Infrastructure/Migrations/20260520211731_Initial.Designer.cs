@@ -12,7 +12,7 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace Contra_Filé.Infrastructure.Migrations
 {
     [DbContext(typeof(ContraFiléContext))]
-    [Migration("20260520211321_Initial")]
+    [Migration("20260520211731_Initial")]
     partial class Initial
     {
         /// <inheritdoc />

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Contra-Filé.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f91e7971e035a876b9a9ad76bb308d53b9f8f0d5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0a0652f19ec1cc53b1855d74559d00d34de9fd2b")]
 [assembly: System.Reflection.AssemblyProductAttribute("Contra-Filé.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Contra-Filé.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
